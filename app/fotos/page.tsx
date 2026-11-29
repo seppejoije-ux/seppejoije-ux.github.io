@@ -17,6 +17,22 @@ const EVENTS = [
   },  
 */
 
+      {
+    titel: "SZPD CAFÉ",
+    tekst: "editie 1",
+    fotos: [
+      "/FotosEvent/SZPDcafé1/szpdcafé1.webp",
+      "/FotosEvent/SZPDcafé1/szpdcafé2.webp",
+      "/FotosEvent/SZPDcafé1/szpdcafé3.webp",
+      "/FotosEvent/SZPDcafé1/szpdcafé4.webp",
+      "/FotosEvent/SZPDcafé1/szpdcafé5.webp",
+      "/FotosEvent/SZPDcafé1/szpdcafé6.webp",
+      "/FotosEvent/SZPDcafé1/szpdcafé7.webp",
+      "/FotosEvent/SZPDcafé1/szpdcafé8.webp",
+    ],
+  },
+
+
 
       {
     titel: "Halloween",
