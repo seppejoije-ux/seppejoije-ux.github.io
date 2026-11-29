@@ -24,7 +24,7 @@ export default function ContactPage() {
         <li>
           Instagram:{" "}
           <a
-            href="https://www.instagram.com/szpd.roeselare/"
+            href="https://www.instagram.com/szpd.rsl/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-blue-700 hover:underline"
