@@ -175,19 +175,11 @@ export default function Home() {
 
         <div className="flex-1 flex justify-center">
           <div className="flex flex-col gap-4 w-full max-w-xs sm:max-w-sm lg:w-fit lg:max-w-none">
-            <a
-              href="/FotosHome/flyer_szpd_cafe_2026.png"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Open de flyer in een nieuw tabblad"
-              className="block"
-            >
-              <img
-                src="/FotosHome/crew.webp"
-                alt="crew"
-                className="block w-full h-auto lg:w-auto lg:h-150 cursor-zoom-in"
-              />
-            </a>
+            <img
+              src="/FotosHome/crew.webp"
+              alt="crew"
+              className="block w-full h-auto lg:w-auto lg:h-150"
+            />
 
 
           </div>
