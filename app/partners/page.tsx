@@ -29,6 +29,8 @@ const partners: Partner[] = [
   // { naam: "Partner één", logo: "/LogosSponsors/Decoral.jpg" }, // logo zonder website
   { naam: "Partner twee", logo: "/LogosSponsors/ClassicDesign.webp", website: "https://classic-design.be/" },
   { naam: "Partner drie", logo: "/LogosSponsors/Stuvo.webp", website: "https://www.vives.be/nl/studeren/stuvo" },
+  { naam: "Partner vier", logo: "/LogosSponsors/Acerta.webp", website: "https://www.acerta.be/nl/starters?gad_source=1&gad_campaignid=1755231816&gbraid=0AAAAAC0bry4CA9aNLDNyVaQHQ-pSqjt1I&gclid=Cj0KCQiA_bnYBhDcARIsANd3ZIqcxIz9IPKRaIOICOblwvMF8KtA2ORgCVnm1P70uUqeGOr_C2-WQC0aAhH9EALw_wcB" },
+
   // geen logo -> naam als tekst: { naam: "Partner vier", website: "https://www.voorbeeld.com" },
   // { naam: "Partner vijf" },
 ];
