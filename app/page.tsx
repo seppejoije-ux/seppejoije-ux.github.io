@@ -183,18 +183,13 @@ export default function Home() {
               className="block"
             >
               <img
-                src="/FotosHome/flyer_szpd_cafe_2026.png"
-                alt="Flyer SZPD Café 26 november"
+                src="/FotosHome/crew.webp"
+                alt="crew"
                 className="block w-full h-auto lg:w-auto lg:h-150 cursor-zoom-in"
               />
             </a>
 
-            <a
-              href="https://www.szpdroeselare.be/events/2026-11-26-szpd-cafe/"
-              className="block w-full rounded-md bg-blue-700 px-4 py-3 text-center text-sm sm:text-base font-bold uppercase tracking-wide text-yellow-300 hover:bg-blue-800 transition-colors"
-            >
-              Vooraf inschrijven = gratis drankje
-            </a>
+
           </div>
         </div>
       </section>
