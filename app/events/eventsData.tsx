@@ -15,6 +15,18 @@ export type SzpdEvent = {
 };
 
 export const events: SzpdEvent[] = [
+
+    {
+    date: "2027-...-...",
+    day: "...",
+    month: "...",
+    title: "Pubquiz",
+    location: "19:00 · De Sloeber",
+    description: "Quiz",
+    type: "szpd",
+
+  },
+  
     {
     date: "2026-11-26",
     day: "26",

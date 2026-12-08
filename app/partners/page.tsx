@@ -2,6 +2,7 @@ type Partner = {
   naam: string;
   logo?: string; // pad in /public, bv. "/partners/acme.png"
   website?: string; // optioneel: zonder website is het logo niet klikbaar
+  groot?: boolean; // optioneel: logo iets groter weergeven
 };
 
 type Hoofdsponsor = Partner & {
@@ -25,23 +26,30 @@ const hoofdsponsor: Hoofdsponsor = {
 };
 
 // Voeg hier gewoon partners toe of verwijder ze.
+// Zet groot: true bij een logo om het iets groter weer te geven.
 const partners: Partner[] = [
   // { naam: "Partner één", logo: "/LogosSponsors/Decoral.jpg" }, // logo zonder website
-  { naam: "Partner twee", logo: "/LogosSponsors/ClassicDesign.webp", website: "https://classic-design.be/" },
-  { naam: "Partner drie", logo: "/LogosSponsors/Stuvo.webp", website: "https://www.vives.be/nl/studeren/stuvo" },
-  { naam: "Partner vier", logo: "/LogosSponsors/Acerta.webp", website: "https://www.acerta.be/nl/starters?gad_source=1&gad_campaignid=1755231816&gbraid=0AAAAAC0bry4CA9aNLDNyVaQHQ-pSqjt1I&gclid=Cj0KCQiA_bnYBhDcARIsANd3ZIqcxIz9IPKRaIOICOblwvMF8KtA2ORgCVnm1P70uUqeGOr_C2-WQC0aAhH9EALw_wcB" },
+
+  { naam: "Partner twee", logo: "/LogosSponsors/Decoral.webp", website: "https://www.facebook.com/Koolskamp/?locale=nl_BE", groot: true },
+  { naam: "Partner drie", logo: "/LogosSponsors/Stuvo.webp", website: "https://www.vives.be/nl/studeren/stuvo", groot: true },
+  { naam: "Partner vier", logo: "/LogosSponsors/Acerta.webp", website: "https://www.acerta.be/nl/starters?gad_source=1&gad_campaignid=1755231816&gbraid=0AAAAAC0bry4CA9aNLDNyVaQHQ-pSqjt1I&gclid=Cj0KCQiA_bnYBhDcARIsANd3ZIqcxIz9IPKRaIOICOblwvMF8KtA2ORgCVnm1P70uUqeGOr_C2-WQC0aAhH9EALw_wcB", groot: true },
+  { naam: "Partner vijf", logo: "/LogosSponsors/ClassicDesign.webp", website: "https://classic-design.be/", groot: true },
 
   // geen logo -> naam als tekst: { naam: "Partner vier", website: "https://www.voorbeeld.com" },
   // { naam: "Partner vijf" },
 ];
 
 function PartnerKaart({ partner }: { partner: Partner }) {
+  const hoogte = partner.groot
+    ? "h-52 sm:h-64" // groter
+    : "h-40 sm:h-52"; // standaard
+
   const inhoud = partner.logo ? (
     <img
       src={partner.logo}
       alt={partner.naam}
       loading="lazy"
-      className="h-40 sm:h-52 w-auto max-w-full object-contain"
+      className={`${hoogte} w-auto max-w-full object-contain`}
     />
   ) : (
     <span className="text-center font-semibold text-neutral-700 text-2xl">
@@ -143,7 +151,7 @@ export default function Partners() {
         Bedankt voor jullie steun!
       </p>
 
-      <hr className="my-12 border-t-2 border-black" />  
+      <hr className="my-12 border-t-2 border-black" />
 
 
       {/* Hoofdsponsor */}
