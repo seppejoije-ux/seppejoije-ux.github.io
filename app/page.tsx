@@ -147,7 +147,8 @@ export default function Home() {
       {/* Strepen */}
       <div className="w-full">
         <div className="h-3 sm:h-5 w-full bg-blue-700" />
-        <div className="h-3 sm:h-5 w-full bg-yellow-300 mb-5" />
+        <div className="h-3 sm:h-5 w-full bg-yellow-300" />
+        <div className="h-3 sm:h-5 w-full bg-blue-700 mb-5" />
       </div>
 
       {/* Wie zijn wij */}
@@ -176,7 +177,7 @@ export default function Home() {
         <div className="flex-1 flex justify-center">
           <div className="flex flex-col gap-4 w-full max-w-xs sm:max-w-sm lg:w-fit lg:max-w-none">
             <img
-              src="/FotosHome/crew.webp"
+              src="/FotosEvent/Quiz_2027/Affiche.webp"
               alt="crew"
               className="block w-full h-auto lg:w-auto lg:h-150"
             />

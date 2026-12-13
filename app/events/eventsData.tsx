@@ -16,15 +16,63 @@ export type SzpdEvent = {
 
 export const events: SzpdEvent[] = [
 
-    {
-    date: "2027-...-...",
-    day: "...",
-    month: "...",
-    title: "Pubquiz",
-    location: "19:00 · De Sloeber",
-    description: "Quiz",
+  {
+    date: "2027-03-19",
+    day: "19",
+    month: "MAART",
+    title: "SZPD QUIZ",
+    location: "19:30 · Zaal De Sloeber, Koolskamp",
+    description: "Quiz in samenwerking met De Sloeber. €25 per ploeg, max. 5 personen.",
     type: "szpd",
+    info: (
+      <>
 
+        <p className="mb-4">
+          Studentenvereniging SZPD presenteert haar quiz, in samenwerking met
+          De Sloeber. Verzamel je ploeg en kom mee quizzen!
+        </p>
+
+        <ul className="mb-4 list-disc pl-5">
+          <li><strong>Wanneer:</strong> vrijdag 19 maart 2027</li>
+          <li><strong>Deuren:</strong> 19u30</li>
+          <li><strong>Start quiz:</strong> 20u</li>
+          <li><strong>Prijs:</strong> €25 per ploeg</li>
+          <li><strong>Ploeg:</strong> maximum 5 personen</li>
+          <li>
+            <strong>Locatie:</strong> Zaal De Sloeber, Gemeentehuisstraat 1,
+            8851 Koolskamp
+          </li>
+        </ul>
+
+        <p className="mb-2">
+          <strong>Inschrijven</strong> doe je via{" "}
+          <a
+            href="mailto:bestuur@szpdroeselare.be?subject=Inschrijving%20SZPD%20Quiz"
+            className="font-semibold underline"
+          >
+            bestuur@szpdroeselare.be
+          </a>
+        </p>
+
+        <p className="mb-6 italic">
+          Na de voorlopige inschrijving ontvang je de betalingsgegevens per mail.
+          Je inschrijving is pas definitief na ontvangst van de betaling.
+        </p>
+
+   <div className="mt-8 border-t pt-6 text-center">
+        <p className="mb-3 font-semibold">Met dank aan</p>
+        <img
+          src="/LogosSponsors/Decoral.webp"
+          alt="Logo Decoral"
+          className="mx-auto mb-3 w-58 rounded-lg"
+        />
+        <p className="text-sm">
+          Schilderwerken (binnen en buiten), vloerbekleding, raamdecoratie en
+          spuitwerken
+        </p>
+      </div>
+      </>
+    ),
   },
   
     {

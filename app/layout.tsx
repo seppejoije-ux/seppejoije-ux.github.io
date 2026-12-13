@@ -73,8 +73,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </nav>
 
         <div className="w-full">
-          <div className="h-3 sm:h-5 w-full bg-blue-700" />
-          <div className="h-3 sm:h-5 w-full bg-yellow-300" />
+        <div className="h-3 sm:h-5 w-full bg-blue-700" />
+        <div className="h-3 sm:h-5 w-full bg-yellow-300" />
+        <div className="h-3 sm:h-5 w-full bg-blue-700 mb-5" />
         </div>
 
         {children}
